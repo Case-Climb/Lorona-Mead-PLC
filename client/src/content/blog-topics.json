@@ -2,6 +2,134 @@
   "_readme": "Queue of upcoming blog topics. The generator takes the first topic whose id has not been used by a post yet (posts record it as topicId). Reorder, edit, or add entries any time. category = practice area slug (dui, drug-charges, assault-domestic-violence, theft-white-collar, weapons-charges, expungements) or general. location = phoenix, scottsdale, mesa, tempe, or arizona. When the queue runs out, Claude picks a fresh topic automatically. image/imageAlt: featured image for the post (pre-generated with Higgsfield into client/public/blog-images). Topics without one use the practice area's photo.",
   "topics": [
     {
+      "id": "new-years-eve-dui-phoenix",
+      "workingTitle": "New Year's Eve DUI Arrest in Phoenix: What to Do Next",
+      "primaryKeyword": "new year's eve dui phoenix",
+      "category": "dui",
+      "location": "phoenix",
+      "notes": "Seasonal New Year's DUI enforcement in Phoenix; immediate steps after arrest, release, and the 30-day MVD hearing deadline (link to existing MVD hearing and first-offense DUI posts instead of repeating them).",
+      "publishDate": "2027-01-01"
+    },
+    {
+      "id": "criminal-record-employment-arizona",
+      "workingTitle": "How a Criminal Record Affects Employment in Arizona",
+      "primaryKeyword": "criminal record employment arizona",
+      "category": "expungements",
+      "location": "arizona",
+      "notes": "Timely for January job hunting; Arizona background check rules, what employers see, and options like set-aside and record sealing (link to existing set-aside and record-sealing posts).",
+      "image": "/blog-images/criminal-record-employment-arizona.jpg",
+      "imageAlt": "Job application on a clipboard with the Phoenix skyline at evening",
+      "publishDate": "2027-01-03"
+    },
+    {
+      "id": "talking-to-police-should-you",
+      "workingTitle": "Should You Talk to the Police Without a Lawyer in Arizona?",
+      "primaryKeyword": "talking to police without a lawyer arizona",
+      "category": "general",
+      "location": "arizona",
+      "notes": "Fifth and Sixth Amendment rights, voluntary interviews vs. custodial interrogation, and how to invoke the right to counsel clearly.",
+      "image": "/blog-images/talking-to-police-should-you.jpg",
+      "imageAlt": "Empty police interview room with a single overhead light",
+      "publishDate": "2027-01-06"
+    },
+    {
+      "id": "weapons-misconduct-arizona",
+      "workingTitle": "Misconduct Involving Weapons in Arizona: Common Charges Explained",
+      "primaryKeyword": "misconduct involving weapons arizona",
+      "category": "weapons-charges",
+      "location": "arizona",
+      "notes": "Overview of A.R.S. § 13-3102 (prohibited places, concealed carry rules, weapons in vehicles/bars/airports); link to existing prohibited-possessor post rather than repeating it.",
+      "image": "/blog-images/weapons-misconduct-arizona.jpg",
+      "imageAlt": "Empty leather holster beside an open law book",
+      "publishDate": "2027-01-08"
+    },
+    {
+      "id": "disorderly-conduct-arizona",
+      "workingTitle": "Disorderly Conduct Charges in Tempe: Fighting, Noise & Domestic Disputes",
+      "primaryKeyword": "disorderly conduct charge tempe",
+      "category": "assault-domestic-violence",
+      "location": "tempe",
+      "notes": "Adapted for Tempe as ASU spring semester begins; fighting, disruptive behavior, and domestic-violence-tagged disorderly conduct.",
+      "image": "/blog-images/disorderly-conduct-arizona.jpg",
+      "imageAlt": "Empty street after midnight with a knocked-over chair",
+      "publishDate": "2027-01-11"
+    },
+    {
+      "id": "dui-drugs-prescription-arizona",
+      "workingTitle": "DUI for Prescription Drugs in Arizona: Can You Be Charged?",
+      "primaryKeyword": "prescription drug dui arizona",
+      "category": "dui",
+      "location": "arizona",
+      "notes": "Explain A.R.S. § 28-1381(A)(1) impairment to the slightest degree even with a valid prescription, blood testing, and common defenses.",
+      "image": "/blog-images/dui-drugs-prescription-arizona.jpg",
+      "imageAlt": "Prescription bottle and car keys on a nightstand",
+      "publishDate": "2027-01-13"
+    },
+    {
+      "id": "drug-paraphernalia-charges",
+      "workingTitle": "Drug Paraphernalia Charges in Mesa: What Counts & Possible Defenses",
+      "primaryKeyword": "drug paraphernalia charge mesa",
+      "category": "drug-charges",
+      "location": "mesa",
+      "notes": "Adapted for Mesa/East Valley; A.R.S. § 13-3415, felony exposure, diversion/Prop 200 options; link to existing drug diversion post.",
+      "image": "/blog-images/drug-paraphernalia-charges.jpg",
+      "imageAlt": "Glass jar and pocket scale under a spotlight",
+      "publishDate": "2027-01-16"
+    },
+    {
+      "id": "identity-theft-charges-arizona",
+      "workingTitle": "Identity Theft and Fraud Charges in Arizona: What to Expect",
+      "primaryKeyword": "identity theft charges arizona",
+      "category": "theft-white-collar",
+      "location": "arizona",
+      "notes": "Timely post-holiday/pre-tax season; taking identity of another (A.R.S. § 13-2008), account/card fraud, felony exposure, and defense strategies.",
+      "image": "/blog-images/identity-theft-charges-arizona.jpg",
+      "imageAlt": "Credit card on a laptop keyboard lit by the screen",
+      "publishDate": "2027-01-18"
+    },
+    {
+      "id": "phoenix-criminal-court-process",
+      "workingTitle": "The Criminal Court Process in Maricopa County, Step by Step",
+      "primaryKeyword": "maricopa county criminal court process",
+      "category": "general",
+      "location": "phoenix",
+      "notes": "Walk through initial appearance, preliminary hearing or grand jury, arraignment, pretrial conferences, and plea vs. trial in Phoenix/Maricopa County courts.",
+      "image": "/blog-images/phoenix-criminal-court-process.jpg",
+      "imageAlt": "Grand courthouse hallway with marble floors",
+      "publishDate": "2027-01-21"
+    },
+    {
+      "id": "self-defense-laws-arizona",
+      "workingTitle": "Self-Defense and Justification Laws in Arizona: What Protects You?",
+      "primaryKeyword": "arizona self defense laws",
+      "category": "assault-domestic-violence",
+      "location": "arizona",
+      "notes": "Explain Arizona justification statutes (self-defense, defense of others, Castle Doctrine) carefully and accurately without overpromising.",
+      "image": "/blog-images/self-defense-laws-arizona.jpg",
+      "imageAlt": "Front door deadbolt under a porch light at night",
+      "publishDate": "2027-01-23"
+    },
+    {
+      "id": "super-extreme-dui-scottsdale",
+      "workingTitle": "Super Extreme DUI in Scottsdale: What a 0.20+ BAC Charge Means",
+      "primaryKeyword": "super extreme dui scottsdale",
+      "category": "dui",
+      "location": "scottsdale",
+      "notes": "Timely for late-January Scottsdale event season (Barrett-Jackson / WM Phoenix Open corridor); explain A.R.S. § 28-1382(A)(2) 0.20+ BAC penalties, ignition interlock, and defenses; link to existing Extreme DUI and MVD hearing posts.",
+      "publishDate": "2027-01-26"
+    },
+    {
+      "id": "restore-gun-rights-arizona",
+      "workingTitle": "How to Restore Your Gun Rights in Arizona After a Felony Conviction",
+      "primaryKeyword": "restore gun rights arizona",
+      "category": "expungements",
+      "location": "arizona",
+      "notes": "Explain waiting periods, serious vs. non-serious offenses, relationship to set-aside and civil rights restoration; link to existing prohibited-possessor and set-aside posts.",
+      "image": "/blog-images/restore-gun-rights-arizona.jpg",
+      "imageAlt": "Legal petition and fountain pen with a flag in the background",
+      "publishDate": "2027-01-28"
+    },
+    {
       "id": "aggravated-dui-felony-arizona",
       "workingTitle": "Aggravated DUI in Arizona: When a DUI Becomes a Felony",
       "primaryKeyword": "aggravated dui arizona",
@@ -297,16 +425,6 @@
       "imageAlt": "Car pulled over at night with police lights reflecting on a Phoenix street"
     },
     {
-      "id": "restore-gun-rights-arizona",
-      "workingTitle": "How to Restore Your Gun Rights in Arizona",
-      "primaryKeyword": "restore gun rights Arizona",
-      "category": "expungements",
-      "location": "arizona",
-      "notes": "Overview of firearm rights restoration after a conviction and how it relates to set-asides.",
-      "image": "/blog-images/restore-gun-rights-arizona.jpg",
-      "imageAlt": "Legal petition and fountain pen with a flag in the background"
-    },
-    {
       "id": "arizona-marijuana-laws-what-is-still-illegal",
       "workingTitle": "Arizona Marijuana Laws: What Is Still Illegal After Legalization",
       "primaryKeyword": "Arizona marijuana laws",
@@ -315,76 +433,6 @@
       "notes": "Possession limits, DUI-drug issues, sales without a license, and federal property.",
       "image": "/blog-images/arizona-marijuana-laws-what-is-still-illegal.jpg",
       "imageAlt": "Cannabis leaf shadow across an open law book and gavel"
-    },
-    {
-      "id": "criminal-record-employment-arizona",
-      "workingTitle": "How a Criminal Record Affects Employment in Arizona",
-      "primaryKeyword": "criminal record employment Arizona",
-      "category": "expungements",
-      "location": "arizona",
-      "notes": "Background checks, set-asides, record sealing options, and answering application questions honestly.",
-      "image": "/blog-images/criminal-record-employment-arizona.jpg",
-      "imageAlt": "Job application on a clipboard with the Phoenix skyline at evening"
-    },
-    {
-      "id": "talking-to-police-should-you",
-      "workingTitle": "Should You Talk to the Police Without a Lawyer?",
-      "primaryKeyword": "talk to police without lawyer",
-      "category": "general",
-      "location": "arizona",
-      "notes": "Why voluntary statements hurt defendants; how to invoke the right to remain silent clearly.",
-      "image": "/blog-images/talking-to-police-should-you.jpg",
-      "imageAlt": "Empty police interview room with a single overhead light"
-    },
-    {
-      "id": "drug-paraphernalia-charges",
-      "workingTitle": "Drug Paraphernalia Charges in Arizona",
-      "primaryKeyword": "drug paraphernalia charge Arizona",
-      "category": "drug-charges",
-      "location": "arizona",
-      "notes": "What counts as paraphernalia, typical outcomes, and diversion options.",
-      "image": "/blog-images/drug-paraphernalia-charges.jpg",
-      "imageAlt": "Glass jar and pocket scale under a spotlight"
-    },
-    {
-      "id": "phoenix-criminal-court-process",
-      "workingTitle": "The Criminal Court Process in Maricopa County, Step by Step",
-      "primaryKeyword": "Maricopa County criminal court process",
-      "category": "general",
-      "location": "phoenix",
-      "notes": "Initial appearance, arraignment, pretrial conferences, plea offers, trial, and sentencing.",
-      "image": "/blog-images/phoenix-criminal-court-process.jpg",
-      "imageAlt": "Grand courthouse hallway with marble floors"
-    },
-    {
-      "id": "weapons-misconduct-arizona",
-      "workingTitle": "Misconduct Involving Weapons in Arizona",
-      "primaryKeyword": "misconduct involving weapons Arizona",
-      "category": "weapons-charges",
-      "location": "arizona",
-      "notes": "Common scenarios that lead to weapons charges despite Arizona's permissive gun laws.",
-      "image": "/blog-images/weapons-misconduct-arizona.jpg",
-      "imageAlt": "Empty leather holster beside an open law book"
-    },
-    {
-      "id": "disorderly-conduct-arizona",
-      "workingTitle": "Disorderly Conduct Charges in Arizona",
-      "primaryKeyword": "disorderly conduct Arizona",
-      "category": "assault-domestic-violence",
-      "location": "arizona",
-      "notes": "What the charge covers, domestic-violence designations, and potential defenses.",
-      "image": "/blog-images/disorderly-conduct-arizona.jpg",
-      "imageAlt": "Empty street after midnight with a knocked-over chair"
-    },
-    {
-      "id": "identity-theft-charges-arizona",
-      "workingTitle": "Identity Theft and Fraud Charges in Arizona",
-      "primaryKeyword": "identity theft charges Arizona",
-      "category": "theft-white-collar",
-      "location": "arizona",
-      "notes": "Types of fraud charges and why digital evidence needs careful review.",
-      "image": "/blog-images/identity-theft-charges-arizona.jpg",
-      "imageAlt": "Credit card on a laptop keyboard lit by the screen"
     },
     {
       "id": "federal-vs-state-drug-charges",
@@ -405,26 +453,6 @@
       "notes": "Consequences for students, diversion possibilities, and protecting future opportunities.",
       "image": "/blog-images/tempe-shoplifting-students.jpg",
       "imageAlt": "Campus walkway at dusk with a backpack on a bench"
-    },
-    {
-      "id": "self-defense-laws-arizona",
-      "workingTitle": "Self-Defense and Justification Laws in Arizona",
-      "primaryKeyword": "self defense law Arizona",
-      "category": "assault-domestic-violence",
-      "location": "arizona",
-      "notes": "Overview of justification defenses and the importance of evidence in self-defense claims.",
-      "image": "/blog-images/self-defense-laws-arizona.jpg",
-      "imageAlt": "Front door deadbolt under a porch light at night"
-    },
-    {
-      "id": "dui-drugs-prescription-arizona",
-      "workingTitle": "DUI for Prescription Drugs in Arizona",
-      "primaryKeyword": "prescription drug DUI Arizona",
-      "category": "dui",
-      "location": "arizona",
-      "notes": "Impairment vs. metabolite issues and how lawful prescriptions factor into a defense.",
-      "image": "/blog-images/dui-drugs-prescription-arizona.jpg",
-      "imageAlt": "Prescription bottle and car keys on a nightstand"
     },
     {
       "id": "what-to-ask-criminal-defense-attorney",
